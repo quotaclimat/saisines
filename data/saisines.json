@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-11-05",
+ "last_updated": "2026-12-05",
  "saisines": [
   {
    "id": "3eadf764f2cd80578cf1dd8628f07014",
@@ -155,23 +155,6 @@
    "conclusion_html": ""
   },
   {
-   "id": "372df764f2cd808583a9d200c982b946",
-   "name": "Le climat a toujours fluctué de façon naturelle et il n’y a aucune raison de s’en inquiéter",
-   "media": "Europe 1",
-   "emission": "Europe 1 Info",
-   "date": "2026-05-27",
-   "statut": "Recours gracieux",
-   "motif": "Manque de rigueur et d’honnêteté de l’information et perte de maîtrise de l’antenne",
-   "contexte_html": "À l’antenne, une auditrice affirme que le climat a toujours fluctué de façon naturelle, en <strong>s&#x27;appuyant sur des souvenirs familiaux</strong> de chaleur estivale dans les années 1940-1976 pour suggérer que les épisodes actuels ne sont pas différents des précédents. <strong>La journaliste valide partiellement cette affirmation.</strong>",
-   "propos_html": "Auditrice : “Je trouve qu&#x27;on fait peur aux gens. Mais ma maman a eu mes sœurs en 1947-1948, affamées. C&#x27;est extrêmement chaud m&#x27;a dit ma maman, donc je pense que nous pouvons quand même supporter. <strong>Les seuls qui ne supportent pas sont les personnes âgées et les enfants</strong>, ça je suis d&#x27;accord, mais je pense qu&#x27;après l&#x27;épisode de froid et de pluie vieux que nous avons eu, je pense qu&#x27;on ne peut qu&#x27;être heureux. Et c&#x27;est vrai, regardez, on a subi 76 et nous sommes encore là, c&#x27;est ce que je me dis, <strong>arrêtons de faire peur aux gens, de leur dire qu&#x27;il fait trop chaud, arrêtons un petit peu</strong>, excusez-moi, ça c&#x27;est mon point de vue, mais <strong>on a eu des années très chaudes et moi ma maman m&#x27;a toujours raconté ça, qu&#x27;il faisait très chaud, que mes soeurs étaient toutes petites</strong>. ",
-   "science_html": "<strong>🟥 </strong><strong>Les faits</strong> :<br>Les preuves scientifiques montrent clairement que <a href=\"https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WG1_SPM_French.pdf\" target=\"_blank\" rel=\"noopener\">les changements climatiques récents sont dus aux émissions de gaz à effet de serre provenant des activités humaines</a>*. Le climat terrestre fluctue naturellement en raison de l&#x27;activité volcanique, solaire et des variations de l&#x27;orbite terrestre, <strong>mais les scientifiques démontrent que les fluctuations naturelles ne peuvent pas expliquer les changements actuels</strong>.<br><br>* Il s’agit du premier point (A1) de la synthèse du sixième rapport d’évaluation du Groupe d’experts intergouvernemental sur l’évolution du climat (GIEC), publiée le 20 mars 2023. <a href=\"https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WG1_SPM_French.pdf\" target=\"_blank\" rel=\"noopener\">https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WG1_SPM_French.pdf</a>. ",
-   "illustration": "images/372df764f2cd808583a9d200c982b946-9edebbc47b.jpg",
-   "decryptage_url": "",
-   "decryptage_html": "",
-   "conclusion_url": "",
-   "conclusion_html": ""
-  },
-  {
    "id": "372df764f2cd80e5b93cdcc65b85e11d",
    "name": "G. Lejeune minimise l'épisode caniculaire inédit de mai et ses conséquences",
    "media": "CNews",
@@ -183,6 +166,23 @@
    "propos_html": "&quot;J&#x27;ai du mal à comprendre l&#x27;emballement tout à coup autour des vagues de chaleur qui sont pas encore au-dessus de 40 degrés non plus&quot; &quot;Les images qu&#x27;on vient de voir, c&#x27;est juste de l&#x27;inaptitude à avoir un animal, et les gens qui oublient leur enfant dans la voiture c&#x27;est un manque de bon sens absolu&quot; &quot;Dans le sud de la France, ces températures c&#x27;est vraiment quelque chose qui arrive régulièrement, les gens se sont adaptés et s&#x27;adaptent depuis très longtemps, et on n&#x27;a pas besoin de leur faire des tutoriels pour survivre en cas de forte chaleur”",
    "science_html": "<strong>🟥 </strong><strong>Les faits</strong> :<br>Les chiffres de Santé publique France sont sans ambiguïté : la première canicule de l&#x27;été 2025 (19 juin–6 juillet, 60 départements) a provoqué au moins 480 décès en excès, <a href=\"https://www.santepubliquefrance.fr/climat/fortes-chaleurs-canicule/bulletin-national/canicule-et-sante-exces-de-mortalite-bulletin-du-23-juillet-2025\" target=\"_blank\" rel=\"noopener\">soit +5,5 % de mortalité</a>. La deuxième canicule (8–19 août) a entraîné au moins 280 décès supplémentaires (+4,7 %). En ce qui concerne la canicule actuelle (mai 2026), <a href=\"https://www.franceinfo.fr/environnement/deja-plusieurs-morts-liees-a-l-episode-de-fortes-chaleurs-selon-la-porte-parole-du-gouvernement-maud-bregeon_8029229.html\" target=\"_blank\" rel=\"noopener\">au moins 7 décès ont été recensés depuis le début de l’épisode de fortes chaleurs.</a><br><br>Cette vague de chaleur est exceptionnelle par sa <strong>précocité, son intensité et sa durée</strong>. Le lundi 25 mai a d’ailleurs été la <strong>journée la plus chaude jamais connue en mai</strong> avec <a href=\"https://meteofrance.com/actualites-et-dossiers/actualites/meteo-episode-de-chaleur-precoce-remarquable-et-durable\" target=\"_blank\" rel=\"noopener\">une température moyenne de 24,6 °C à l’échelle du pays</a>. Météo France rappelle que “la vague de chaleur la plus précoce avait pour le moment été celle de mi-juin 2022. Il y a donc <strong>une précocité de près de trois semaines sur le dernier épisode le plus précoce</strong>”.<br><br>Par ailleurs, affirmer que le Sud de la France est habitué et adapté à ces chaleurs est erroné. En effet, <strong>la Nouvelle-Aquitaine et la Provence-Alpes-Côte d&#x27;Azur sont les deux régions les plus frappées lors de la canicule d&#x27;août 2025</strong>, avec chacune au moins 90 décès en excès<a href=\"https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/vagues-de-chaleur-canicules/canicule-sante-publique-france-a-recense-au-moins-280-morts-en-exces-pendant-l-episode-du-mois-d-aout-par-rapport-a-la-normale_7486105.html\" target=\"_blank\" rel=\"noopener\"> (+7,9 % et +7,7 % respectivement)</a>. Ces régions du Sud, supposément &quot;adaptées&quot;, sont celles où l’on en meurt le plus. Les plans de prévention canicule (numéros verts, ouverture de lieux frais, tutoriels) existent précisément parce qu&#x27;ils sauvent des vies.<br><br>Météo France alerte : “Avec le changement climatique, on s’attend à observer de tels épisodes de chaleur de plus en plus fréquemment. Ils seront de plus en plus précoces et de plus en plus intenses. <strong>Ils nécessitent une plus grande prudence et la connaissance des bons gestes pour se protéger</strong>”. Or, ce qu’affirme Geoffroy Lejeune sur ce plateau néglige toute prudence ou bon geste pour se protéger. Minimiser les alertes participe au risque de reproduire les bilans pré-cités.",
    "illustration": "images/372df764f2cd80e5b93cdcc65b85e11d-f4497586fc.jpg",
+   "decryptage_url": "",
+   "decryptage_html": "",
+   "conclusion_url": "",
+   "conclusion_html": ""
+  },
+  {
+   "id": "372df764f2cd808583a9d200c982b946",
+   "name": "Le climat a toujours fluctué de façon naturelle et il n’y a aucune raison de s’en inquiéter",
+   "media": "Europe 1",
+   "emission": "Europe 1 Info",
+   "date": "2026-05-26",
+   "statut": "Recours gracieux",
+   "motif": "Manque de rigueur et d’honnêteté de l’information et perte de maîtrise de l’antenne",
+   "contexte_html": "À l’antenne, une auditrice affirme que le climat a toujours fluctué de façon naturelle, en <strong>s&#x27;appuyant sur des souvenirs familiaux</strong> de chaleur estivale dans les années 1940-1976 pour suggérer que les épisodes actuels ne sont pas différents des précédents. <strong>La journaliste valide partiellement cette affirmation.</strong>",
+   "propos_html": "Auditrice : “Je trouve qu&#x27;on fait peur aux gens. Mais ma maman a eu mes sœurs en 1947-1948, affamées. C&#x27;est extrêmement chaud m&#x27;a dit ma maman, donc je pense que nous pouvons quand même supporter. <strong>Les seuls qui ne supportent pas sont les personnes âgées et les enfants</strong>, ça je suis d&#x27;accord, mais je pense qu&#x27;après l&#x27;épisode de froid et de pluie vieux que nous avons eu, je pense qu&#x27;on ne peut qu&#x27;être heureux. Et c&#x27;est vrai, regardez, on a subi 76 et nous sommes encore là, c&#x27;est ce que je me dis, <strong>arrêtons de faire peur aux gens, de leur dire qu&#x27;il fait trop chaud, arrêtons un petit peu</strong>, excusez-moi, ça c&#x27;est mon point de vue, mais <strong>on a eu des années très chaudes et moi ma maman m&#x27;a toujours raconté ça, qu&#x27;il faisait très chaud, que mes soeurs étaient toutes petites</strong>. ",
+   "science_html": "<strong>🟥 </strong><strong>Les faits</strong> :<br>Les preuves scientifiques montrent clairement que <a href=\"https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WG1_SPM_French.pdf\" target=\"_blank\" rel=\"noopener\">les changements climatiques récents sont dus aux émissions de gaz à effet de serre provenant des activités humaines</a>*. Le climat terrestre fluctue naturellement en raison de l&#x27;activité volcanique, solaire et des variations de l&#x27;orbite terrestre, <strong>mais les scientifiques démontrent que les fluctuations naturelles ne peuvent pas expliquer les changements actuels</strong>.<br><br>* Il s’agit du premier point (A1) de la synthèse du sixième rapport d’évaluation du Groupe d’experts intergouvernemental sur l’évolution du climat (GIEC), publiée le 20 mars 2023. <a href=\"https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WG1_SPM_French.pdf\" target=\"_blank\" rel=\"noopener\">https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WG1_SPM_French.pdf</a>. ",
+   "illustration": "images/372df764f2cd808583a9d200c982b946-9edebbc47b.jpg",
    "decryptage_url": "",
    "decryptage_html": "",
    "conclusion_url": "",
